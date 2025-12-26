@@ -1,0 +1,218 @@
+/* .mnc-card {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mnc-header {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  font-weight: 600;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0078d4;
+  box-shadow: 0 0 4px rgba(0, 120, 212, 0.3);
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.input-error {
+  border-color: #e74c3c !important;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.readonly-input {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.mnc-btn {
+  background-color: #0078d4;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mnc-btn:hover {
+  background-color: #005a9e;
+} */
+
+
+
+/* Page Wrapper */
+.mnc-form-page {
+  min-height: 100vh;
+  padding: 50px 70px;
+  background: #f7f7f9;
+  font-family: 'Segoe UI', Inter, sans-serif;
+}
+
+/* Header */
+.form-header {
+  margin-bottom: 35px;
+}
+.form-header h1 {
+  font-size: 34px;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+.form-header p {
+  font-size: 16px;
+  color: #666;
+}
+.back-btn {
+  background: transparent;
+  color: #6F2C91;
+  border: 1px solid #6F2C91;
+  border-radius: 6px;
+  padding: 6px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+/* Card */
+.mnc-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  border-left: 6px solid #6F2C91;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  max-width: 900px;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 25px;
+}
+label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+}
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  transition: all 0.2s ease;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #6F2C91;
+}
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.input-error {
+  border-color: #e74c3c !important;
+}
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* Two-column grid */
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Readonly input */
+.readonly-input {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* Checkbox group */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.checkbox-group input {
+  width: 18px;
+  height: 18px;
+  accent-color: #6F2C91;
+}
+
+/* Submit button */
+.mnc-btn {
+  padding: 14px 34px;
+  font-size: 15px;
+  background: #6F2C91;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.mnc-btn:hover {
+  background: #5a2375;
+}

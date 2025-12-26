@@ -1,0 +1,205 @@
+/* .action-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.action-dots {
+  cursor: pointer;
+  font-size: 22px;
+  padding: 5px;
+  border: none;
+  background: none;
+}
+
+.dropdown-box {
+  position: absolute;
+  right: 0;
+  top: 25px;
+  background: white;
+   
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 120px;
+  display: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+
+.dropdown-box div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-box div:hover {
+  background: #f0f0f0;
+  
+}
+
+.action-menu.show .dropdown-box {
+  display: block;
+}
+
+
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.p-menuitem:hover {
+ background: #f5f5f5;
+ 
+  border-radius: 6px;
+} */
+
+
+/* ===== Page Wrapper ===== */
+.salesman-page {
+  background: #f7f7f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", Inter, sans-serif;
+}
+
+/* ===== Page Header ===== */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 34px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-top: 6px;
+}
+
+/* ===== Header Actions ===== */
+.page-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Primary Button (Accenture Purple) */
+.primary-btn {
+  background: #6f2c91 !important;
+  border: none !important;
+  font-weight: 500;
+}
+
+.primary-btn:hover {
+  background: #5a2375 !important;
+}
+
+/* Secondary Button */
+.secondary-btn {
+  background: #ffffff !important;
+  color: #6f2c91 !important;
+  border: 1px solid #6f2c91 !important;
+  font-weight: 500;
+}
+
+.secondary-btn:hover {
+  background: #f3edf8 !important;
+}
+
+/* ===== Toolbar / Search ===== */
+.table-toolbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.search-box input {
+  padding-left: 34px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+}
+
+.search-box input:focus {
+  border-color: #6f2c91;
+}
+
+/* ===== DataTable ===== */
+.accenture-table {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Table Header */
+.accenture-table .p-datatable-thead > tr > th {
+  background: #fafafa;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Table Rows */
+.accenture-table .p-datatable-tbody > tr > td {
+  font-size: 14px;
+  color: #444;
+  padding: 12px 14px;
+}
+
+/* Hover */
+.accenture-table .p-datatable-tbody > tr:hover {
+  background: #f6f2fa;
+}
+
+/* ===== Action Button (3 dots) ===== */
+.action-button {
+  color: #6f2c91 !important;
+}
+
+/* Overlay Menu */
+.p-overlaypanel {
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.p-menuitem {
+  font-size: 14px;
+  color: #333;
+}
+
+.p-menuitem:hover {
+  background: #f3edf8;
+}
+
+/* ===== Back Button ===== */
+.back-btn {
+  color: #6f2c91 !important;
+  font-weight: 500;
+}
+
+/* ===== Paginator ===== */
+.p-paginator {
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background: #6f2c91;
+  color: #fff;
+}
+
+
+
+ 
+.card {
+  padding: 2px;
+  border-radius: 16px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-width: 100px;
+  min-height: 100px;
+} 
