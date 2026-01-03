@@ -546,7 +546,189 @@
 
 
 
+// //these is correct
 
+// import React, { useEffect, useState } from "react";
+// import axios from "axios";
+// import {
+//   FiFileText,
+//   FiShoppingCart,
+//   FiTool,
+//   FiGrid,
+//   FiUsers,
+//   FiSettings,
+//   FiBarChart2,
+//   FiBox
+// } from "react-icons/fi";
+// import "./Sidebar.css";
+// import { FiChevronRight } from "react-icons/fi";
+
+
+
+
+// function MenuItem({
+//   node,
+//   level = 0,
+//   onNavigate,
+//   isFirstMainMenu = false,
+//   isSecondMainMenu = false,
+//   isThirdMainMenu = false,
+//   isFourthMainMenu = false,
+//   isFifthMainMenu = false,
+//   isSixthMainMenu = false,
+//   isTenthMainMenu = false,
+// }) {
+//   const [open, setOpen] = useState(false);
+//   const hasChildren = node.children?.length > 0;
+
+//   const handleClick = () => {
+//     if (hasChildren) {
+//       setOpen(!open);
+//     } else if (node.route) {
+//       if (node.route === "/sales/salesman-master") {
+//         onNavigate("/salesman");
+//       } else {
+//         onNavigate(node.route);
+//       }
+//     }
+//   };
+
+//   const getIcon = (title) => {
+//     switch (title) {
+//       case "Sales Information system": return <FiFileText />;
+//       case "Sales": return <FiShoppingCart />;
+//       case "Purchase": return <FiBox />;
+//       case "Job work": return <FiTool />;
+//       case "Store": return <FiGrid />;
+//       case "Accounts": return <FiUsers />;
+//       case "Faulty/Warranty Units": return <FiSettings />;
+//       case "Export (CXML/ASCII)": return <FiBarChart2 />;
+//       case "MIS": return <FiFileText />;
+//       case "Utility": return <FiTool />;
+//       default: return null;
+//     }
+//   };
+
+//   return (
+//     <div className={`menu-item level-${level}`}>
+//       <div className="menu-title" onClick={handleClick}>
+//         {hasChildren && (
+//   <FiChevronRight className={`chevron ${open ? "open" : ""}`} />
+// )}
+
+//         {/* Show icon only for main menu */}
+//         {level === 0 && <span className="menu-icon">{getIcon(node.title)}</span>}
+//         <span>{node.title}</span>
+//       </div>
+
+//       {hasChildren && open && (
+//         <div className="submenu">
+//           {node.children.map((child, index) => (
+//             <React.Fragment key={child.id}>
+//               <MenuItem
+//                 node={child}
+//                 level={level + 1}
+//                 onNavigate={onNavigate}
+//                 isFirstMainMenu={false}
+//                 isSecondMainMenu={false}
+//                 isThirdMainMenu={false}
+//                 isFourthMainMenu={false}
+//                 isFifthMainMenu={false}
+//                 isSixthMainMenu={false}
+//                 isTenthMainMenu={isTenthMainMenu}
+//               />
+
+//               {isFirstMainMenu && level === 0 && (
+//                 <>
+//                   {index === 8 && <hr className="submenu-separator" />}
+//                   {index === 13 && <hr className="submenu-separator" />}
+//                 </>
+//               )}
+//               {isSecondMainMenu && level === 0 && index === 16 && <hr className="submenu-separator" />}
+//               {isThirdMainMenu && level === 0 && index === 7 && <hr className="submenu-separator" />}
+//               {isFourthMainMenu && level === 0 && index === 2 && <hr className="submenu-separator" />}
+//               {isFifthMainMenu && level === 0 && index === 2 && <hr className="submenu-separator" />}
+//               {isSixthMainMenu && level === 0 && (
+//                 <>
+//                   {index === 8 && <hr className="submenu-separator" />}
+//                   {index === 13 && <hr className="submenu-separator" />}
+//                   {index === 21 && <hr className="submenu-separator" />}
+//                 </>
+//               )}
+//               {isTenthMainMenu && level === 0 && (
+//                 <>
+//                   {index === 0 && <hr className="submenu-separator" />}
+//                   {index === 6 && <hr className="submenu-separator" />}
+//                 </>
+//               )}
+//               {isTenthMainMenu && level === 1 && (
+//                 <>
+//                   {[5, 7, 9].includes(index) && <hr className="submenu-separator" />}
+//                 </>
+//               )}
+//             </React.Fragment>
+//           ))}
+//         </div>
+//       )}
+//     </div>
+//   );
+// }
+
+// function buildMenuTree(menu) {
+//   const map = {};
+//   const roots = [];
+
+//   menu.forEach((item) => (map[item.id] = { ...item, children: [] }));
+//   menu.forEach((item) => {
+//     if (item.parent_id) map[item.parent_id].children.push(map[item.id]);
+//     else roots.push(map[item.id]);
+//   });
+
+//   return roots;
+// }
+
+// export default function Sidebar({ onNavigate }) {
+//   const [menu, setMenu] = useState([]);
+
+
+//   useEffect(() => {
+//     axios
+//       .get("http://localhost:5000/api/menu")
+//       .then((resp) => setMenu(buildMenuTree(resp.data)))
+
+
+//       .catch((err) => console.error("Menu load failed", err));
+//   }, []);
+
+//   return (
+//     <aside className="sidebar">
+//       <h2 className="logo">Samartha ERP</h2>
+
+
+     
+
+//       {menu.map((node, index) => (
+//         <MenuItem
+//           key={node.id}
+//           node={node}
+//           onNavigate={onNavigate}
+//           isFirstMainMenu={index === 0}
+//           isSecondMainMenu={index === 1}
+//           isThirdMainMenu={index === 2}
+//           isFourthMainMenu={index === 3}
+//           isFifthMainMenu={index === 4}
+//           isSixthMainMenu={index === 5}
+//           isTenthMainMenu={node.title === "Utility"}
+//         />
+//       ))}
+//     </aside>
+//   );
+// }
+
+
+
+
+//these is correct for collapse and breadcrumbs
 
 import React, { useEffect, useState } from "react";
 import axios from "axios";
@@ -558,18 +740,19 @@ import {
   FiUsers,
   FiSettings,
   FiBarChart2,
-  FiBox
+  FiBox,
+  FiChevronRight,
+  FiChevronLeft,
 } from "react-icons/fi";
 import "./Sidebar.css";
-import { FiChevronRight } from "react-icons/fi";
 
-
-
-
+// ------------------- MenuItem Component -------------------
 function MenuItem({
   node,
   level = 0,
   onNavigate,
+  pathTitles = [],
+  isSidebarCollapsed,
   isFirstMainMenu = false,
   isSecondMainMenu = false,
   isThirdMainMenu = false,
@@ -581,18 +764,21 @@ function MenuItem({
   const [open, setOpen] = useState(false);
   const hasChildren = node.children?.length > 0;
 
+// const navigate = useNavigate();
+
+
   const handleClick = () => {
     if (hasChildren) {
       setOpen(!open);
     } else if (node.route) {
+      // Special route override
       if (node.route === "/sales/salesman-master") {
-        onNavigate("/salesman");
+        onNavigate("/salesman", pathTitles);
       } else {
-        onNavigate(node.route);
+        onNavigate(node.route, pathTitles);
       }
     }
   };
-
   const getIcon = (title) => {
     switch (title) {
       case "Sales Information system": return <FiFileText />;
@@ -611,12 +797,8 @@ function MenuItem({
 
   return (
     <div className={`menu-item level-${level}`}>
-      <div className="menu-title" onClick={handleClick}>
-        {hasChildren && (
-  <FiChevronRight className={`chevron ${open ? "open" : ""}`} />
-)}
-
-        {/* Show icon only for main menu */}
+      <div className="menu-title" onClick={handleClick} title={isSidebarCollapsed ? node.title : ""}>
+        {hasChildren && <FiChevronRight className={`chevron ${open ? "open" : ""}`} />}
         {level === 0 && <span className="menu-icon">{getIcon(node.title)}</span>}
         <span>{node.title}</span>
       </div>
@@ -629,6 +811,8 @@ function MenuItem({
                 node={child}
                 level={level + 1}
                 onNavigate={onNavigate}
+                pathTitles={[...pathTitles, child.title]}
+                isSidebarCollapsed={isSidebarCollapsed}
                 isFirstMainMenu={false}
                 isSecondMainMenu={false}
                 isThirdMainMenu={false}
@@ -638,6 +822,7 @@ function MenuItem({
                 isTenthMainMenu={isTenthMainMenu}
               />
 
+              {/* Submenu separators */}
               {isFirstMainMenu && level === 0 && (
                 <>
                   {index === 8 && <hr className="submenu-separator" />}
@@ -661,11 +846,7 @@ function MenuItem({
                   {index === 6 && <hr className="submenu-separator" />}
                 </>
               )}
-              {isTenthMainMenu && level === 1 && (
-                <>
-                  {[5, 7, 9].includes(index) && <hr className="submenu-separator" />}
-                </>
-              )}
+              {isTenthMainMenu && level === 1 && [5, 7, 9].includes(index) && <hr className="submenu-separator" />}
             </React.Fragment>
           ))}
         </div>
@@ -674,6 +855,7 @@ function MenuItem({
   );
 }
 
+// ------------------- Helper Functions -------------------
 function buildMenuTree(menu) {
   const map = {};
   const roots = [];
@@ -687,9 +869,12 @@ function buildMenuTree(menu) {
   return roots;
 }
 
+
+// ------------------- Sidebar Component -------------------
 export default function Sidebar({ onNavigate }) {
   const [menu, setMenu] = useState([]);
-
+ 
+  const [collapsed, setCollapsed] = useState(false);
 
   useEffect(() => {
     axios
@@ -698,131 +883,42 @@ export default function Sidebar({ onNavigate }) {
       .catch((err) => console.error("Menu load failed", err));
   }, []);
 
+//   
+
+const handleNavigate = (route, breadcrumbs = []) => {
+  onNavigate(route, {
+    breadcrumbs,
+  });
+};
+
+
   return (
-    <aside className="sidebar">
-      <h2 className="logo">Samartha ERP</h2>
+    <aside className={`sidebar ${collapsed ? "collapsed" : ""}`}>
+      <div className="sidebar-header">
+        {!collapsed && <h2 className="logo">Samartha ERP</h2>}
+        <button className="collapse-btn" onClick={() => setCollapsed(!collapsed)}>
+          {collapsed ? <FiChevronRight /> : <FiChevronLeft />}
+        </button>
+      </div>
 
-
-     
-
-      {menu.map((node, index) => (
-        <MenuItem
-          key={node.id}
-          node={node}
-          onNavigate={onNavigate}
-          isFirstMainMenu={index === 0}
-          isSecondMainMenu={index === 1}
-          isThirdMainMenu={index === 2}
-          isFourthMainMenu={index === 3}
-          isFifthMainMenu={index === 4}
-          isSixthMainMenu={index === 5}
-          isTenthMainMenu={node.title === "Utility"}
-        />
-      ))}
+      <div className="menu-wrapper">
+        {menu.map((node, index) => (
+          <MenuItem
+            key={node.id}
+            node={node}
+            onNavigate={handleNavigate}
+            pathTitles={[node.title]}
+            isSidebarCollapsed={collapsed}
+            isFirstMainMenu={index === 0}
+            isSecondMainMenu={index === 1}
+            isThirdMainMenu={index === 2}
+            isFourthMainMenu={index === 3}
+            isFifthMainMenu={index === 4}
+            isSixthMainMenu={index === 5}
+            isTenthMainMenu={node.title === "Utility"}
+          />
+        ))}
+      </div>
     </aside>
   );
 }
-
-
-
-
-
-
-// import React, { useState, useEffect } from "react";
-// import axios from "axios";
-// import { 
-//   FiFileText, FiShoppingCart, FiTool, FiGrid, FiUsers, FiSettings, FiBarChart2, FiBox, FiChevronRight 
-// } from "react-icons/fi";
-// import "./Sidebar.css";
-
-// function MenuItem({ node, level = 0, onNavigate, isSixthMainMenu = false }) {
-//   const [open, setOpen] = useState(level === 0 && isSixthMainMenu ? true : false);
-//   const hasChildren = node.children?.length > 0;
-
-//   const handleClick = () => {
-//     if (hasChildren) {
-//       setOpen(!open);
-//     } else if (node.route) {
-//       onNavigate(node.route);
-//     }
-//   };
-
-//   const getIcon = (title) => {
-//     switch (title) {
-//       case "Sales Information system": return <FiFileText />;
-//       case "Sales": return <FiShoppingCart />;
-//       case "Purchase": return <FiBox />;
-//       case "Job work": return <FiTool />;
-//       case "Store": return <FiGrid />;
-//       case "Accounts": return <FiUsers />;
-//       case "Faulty/Warranty Units": return <FiSettings />;
-//       case "Export (CXML/ASCII)": return <FiBarChart2 />;
-//       case "MIS": return <FiFileText />;
-//       case "Utility": return <FiTool />;
-//       default: return null;
-//     }
-//   };
-
-//   return (
-//     <div className={`menu-item level-${level}`}>
-//       <div className="menu-title" onClick={handleClick}>
-//         {hasChildren && <FiChevronRight className={`chevron ${open ? "open" : ""}`} />}
-//         {level === 0 && <span className="menu-icon">{getIcon(node.title)}</span>}
-//         <span>{node.title}</span>
-//       </div>
-
-//       {hasChildren && open && (
-//         <div className="submenu">
-//           {node.children.map((child) => (
-//             <MenuItem
-//               key={child.id}
-//               node={child}
-//               level={level + 1}
-//               onNavigate={onNavigate}
-//             />
-//           ))}
-//         </div>
-//       )}
-//     </div>
-//   );
-// }
-
-// // Build tree from flat menu list
-// function buildMenuTree(menu) {
-//   const map = {};
-//   const roots = [];
-//   menu.forEach((item) => (map[item.id] = { ...item, children: [] }));
-//   menu.forEach((item) => {
-//     if (item.parent_id) map[item.parent_id]?.children.push(map[item.id]);
-//     else roots.push(map[item.id]);
-//   });
-//   return roots;
-// }
-
-// export default function Sidebar({ onNavigate }) {
-//   const [menu, setMenu] = useState([]);
-
-//   useEffect(() => {
-//     axios
-//       .get("http://localhost:5000/api/menu")
-//       .then((resp) => setMenu(buildMenuTree(resp.data)))
-//       .catch((err) => console.error("Menu load failed", err));
-//   }, []);
-
-//   return (
-//     <aside className="sidebar">
-//       <h2 className="logo">Samartha ERP</h2>
-//       {menu.map((node, index) => (
-//         <MenuItem
-//           key={node.id}
-//           node={node}
-//           onNavigate={onNavigate}
-//           isSixthMainMenu={index === 5} // 6th main menu auto-expanded
-//         />
-//       ))}
-//     </aside>
-//   );
-// }
-
-
-

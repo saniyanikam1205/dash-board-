@@ -1,32 +1,69 @@
-/* .mnc-card {
-  max-width: 700px;
-  margin: 30px auto;
-  padding: 30px 40px;
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+/* Page Wrapper */
+.mnc-form-page {
+  min-height: 100vh;
+  padding: 30px 50px;
+  background: #f7f7f9;
+  font-family: 'Segoe UI', Inter, sans-serif;
 }
 
-.mnc-header {
-  font-size: 24px;
+/* Header */
+.form-header {
   margin-bottom: 25px;
-  color: #1a1a1a;
-  font-weight: 600;
-  border-bottom: 1px solid #e0e0e0;
-  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
+.form-header h1 {
+  font-size: 28px;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.form-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+
+.back-btn {
+  padding: 10px 30px;       /* same as .mnc-btn */
+  font-size: 14px;          /* same as .mnc-btn */
+  border-radius: 5px;       /* same as .mnc-btn */
+  background: #1e88e5;      /* blue background */
+  color: #fff;              /* white text */
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #1565c0;      /* same hover as .mnc-btn */
+}
+
+
+/* Card - completely white, no blue line */
+.mnc-card {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  border-left: none; /* removed blue left border */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Form Groups */
 .form-group {
   margin-bottom: 18px;
 }
 
 label {
-  display: block;
   font-size: 14px;
-  font-weight: 500;
-  margin-bottom: 6px;
-  color: #333;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 5px;
 }
 
 input[type="text"],
@@ -35,152 +72,37 @@ select,
 textarea {
   width: 100%;
   padding: 10px 12px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
   font-size: 14px;
-  outline: none;
-  transition: all 0.2s ease;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  border-color: #0078d4;
-  box-shadow: 0 0 4px rgba(0, 120, 212, 0.3);
-}
-
-textarea {
-  min-height: 100px;
-  resize: vertical;
-}
-
-.input-error {
-  border-color: #e74c3c !important;
-}
-
-.error {
-  color: #e74c3c;
-  font-size: 12px;
-  margin-top: 3px;
-}
-
-.grid-two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-
-.readonly-input {
-  background-color: #f5f5f5;
-  cursor: not-allowed;
-}
-
-.mnc-btn {
-  background-color: #0078d4;
-  color: white;
-  padding: 12px 22px;
-  border: none;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.mnc-btn:hover {
-  background-color: #005a9e;
-} */
-
-
-
-/* Page Wrapper */
-.mnc-form-page {
-  min-height: 100vh;
-  padding: 50px 70px;
-  background: #f7f7f9;
-  font-family: 'Segoe UI', Inter, sans-serif;
-}
-
-/* Header */
-.form-header {
-  margin-bottom: 35px;
-}
-.form-header h1 {
-  font-size: 34px;
-  color: #1a1a1a;
-  margin-bottom: 8px;
-}
-.form-header p {
-  font-size: 16px;
-  color: #666;
-}
-.back-btn {
-  background: transparent;
-  color: #6F2C91;
-  border: 1px solid #6F2C91;
-  border-radius: 6px;
-  padding: 6px 16px;
-  font-size: 14px;
-  cursor: pointer;
-  margin-bottom: 18px;
-}
-
-/* Card */
-.mnc-card {
-  background: #ffffff;
-  padding: 40px;
-  border-radius: 10px;
-  border-left: 6px solid #6F2C91;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-  max-width: 900px;
-}
-
-/* Form Groups */
-.form-group {
-  margin-bottom: 25px;
-}
-label {
-  font-size: 15px;
-  font-weight: 600;
-  color: #333;
-  display: block;
-  margin-bottom: 8px;
-}
-input[type="text"],
-input[type="date"],
-select,
-textarea {
-  width: 100%;
-  padding: 14px;
-  font-size: 15px;
-  border-radius: 6px;
+  border-radius: 4px;
   border: 1px solid #dcdcdc;
-  outline: none;
-  transition: all 0.2s ease;
 }
+
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: #6F2C91;
+  border-color: #1e88e5;
 }
+
 textarea {
-  min-height: 100px;
-  resize: vertical;
+  min-height: 80px;
 }
+
+/* Errors */
 .input-error {
   border-color: #e74c3c !important;
 }
+
 .error {
   color: #e74c3c;
-  font-size: 12px;
-  margin-top: 3px;
+  font-size: 11px;
+  margin-top: 2px;
 }
 
 /* Two-column grid */
 .grid-two {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 12px;
 }
 
 /* Readonly input */
@@ -189,30 +111,39 @@ textarea {
   cursor: not-allowed;
 }
 
-/* Checkbox group */
+/* Checkbox */
 .checkbox-group {
   display: flex;
   align-items: center;
-  gap: 10px;
-}
-.checkbox-group input {
-  width: 18px;
-  height: 18px;
-  accent-color: #6F2C91;
+  gap: 8px;
 }
 
-/* Submit button */
+.checkbox-group input {
+  width: 16px;
+  height: 16px;
+  accent-color: #1e88e5;
+}
+
+/* Bottom Center Button */
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+/* Save Followup Button - BLUE */
 .mnc-btn {
-  padding: 14px 34px;
-  font-size: 15px;
-  background: #6F2C91;
+  padding: 10px 30px;
+  font-size: 14px;
+  border-radius: 5px;
+  background: #1e88e5; /* blue color */
   color: #fff;
   border: none;
-  border-radius: 6px;
   cursor: pointer;
   font-weight: 500;
   transition: all 0.2s ease;
 }
+
 .mnc-btn:hover {
-  background: #5a2375;
+  background: #1565c0;
 }

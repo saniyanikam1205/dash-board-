@@ -1,0 +1,19 @@
+.table-container {
+  max-height: 600px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.table-header {
+  background-color: #e3f2fd; /* faint blue */
+  font-weight: bold;
+}
+
+.table-row:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+.table-row:hover {
+  background-color: #f0f7ff;
+  cursor: pointer;
+}

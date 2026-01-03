@@ -1,4 +1,7 @@
 
+.card {
+  margin-top: 0; /* removes space at the top */
+}
 
 
 /* ===== Page Layout ===== */
@@ -9,12 +12,36 @@
   font-family: "Segoe UI", Inter, sans-serif;
 }
 
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
 /* ===== Header ===== */
 .header h2 {
+  margin:0;
   font-size: 34px;
   font-weight: 600;
   color: #1a1a1a;
-  margin-bottom: 30px;
+  margin-bottom: 30px; 
+}
+
+
+
+/* ===== Back to List Button ===== */
+.back-btn {
+  float: right; /* Aligns button to the right */
+  background: #f0f0f0;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
 }
 
 /* ===== Card Base ===== */
@@ -24,7 +51,7 @@
   padding: 35px 40px;
   margin-bottom: 30px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-  border-left: 6px solid #6f2c91; /* Accenture purple */
+  border-left: none; /* Accenture purple */
 }
 
 /* Card Titles */
@@ -85,20 +112,8 @@ select:focus {
 
 /* ===== Save Button ===== */
 .save-btn {
-  background: #6f2c91;
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  padding: 14px 38px;
-  font-size: 15px;
-  font-weight: 500;
-  cursor: pointer;
-  margin-top: 10px;
-  transition: background 0.25s ease;
-}
-
-.save-btn:hover {
-  background: #5a2375;
+  display: block;      /* Make button a block element */
+  margin: 20px auto 0; 
 }
 
 /* ===== Section Spacing ===== */

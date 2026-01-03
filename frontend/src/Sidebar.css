@@ -1,237 +1,4 @@
- /* Sidebar.css
-.sidebar {
-  width: 260px;
-  background: rgba(255,255,255,0.95);
-  border-right: 1px solid #ddd;
-  padding: 10px;
-  height: 100vh;
-  overflow-y: auto;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
-}
-.menu-item {
-  margin-bottom: 6px;
-}
-.menu-title {
-  display:flex;
-  align-items:center;
-  cursor:pointer;
-  padding:8px;
-  border-radius:6px;
-}
-.menu-title:hover { background: rgba(0,0,0,0.03); }
-.chev { width:20px; display:inline-block; text-align:center; margin-right:6px; }
-.title-text { font-size:14px; }
-.submenu { padding-left: 18px; margin-top:6px; }
-.level-1 .title-text { font-size:13px; color:#333; }
-.level-2 .title-text { font-size:13px; color:#444; } 
- */
-
-
-
-
-
-
-/*these is correct
-
-/*  
- .sidebar {
-  width: 250px;
-  background: #1f3337;
-  color: rgb(255, 255, 255);
-  padding: 20px;
-  height: 100vh;
-  overflow-y: auto;
-  box-shadow: 3px 0 10px rgba(0, 0, 0, 0.2);                                       
-}
-
-.logo {
-  text-align: center;
-  font-size: 22px;
-  margin-bottom: 25px;
-  padding-bottom: 15px;
-  border-bottom: 1px solid #374651;
-}
-
-.menu-item {
-  margin-bottom: 8px;
-}
-
-.menu-title {
-  padding: 10px 12px;
-  cursor: pointer;
-  border-radius: 6px;
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  transition: 0.3s;
-}
-
-.menu-title:hover {
-  background: #374f51;
-}
-
-.submenu {
-  margin-left: 15px;
-  margin-top: 5px;
-  border-left: 2px solid #4b5563;
-  padding-left: 10px;
-}
-
-.add-btn {
-  margin-top: 25px;
-  padding: 10px 15px;
-  width: 100%;
-  background: #25c3eb;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  color: white;
-  font-size: 15px;
-  transition: 0.3s;
-}
-
-.add-btn:hover {
-  background: #1d4ed8;
-} 
-
-
-.submenu-separator {
-  border: none;
-  border-top: 1px solid #aaa;
-  margin: 6px 0;
-} */
-
-
-/* 
-
-.sidebar {
-  width: 260px;
-  background: #1f3137;
-  color: #ffffff;
-  padding: 20px;
-  height: 100vh;
-  overflow-y: auto;
-  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.35);
-}
-
-.logo {
-  text-align: center;
-  font-size: 22px;
-  margin-bottom: 25px;
-  padding-bottom: 15px;
-  border-bottom: 1px solid #374e51;
-  letter-spacing: 1px;
-}
-
-.menu-item {
-  margin-bottom: 6px;
-}
-
-.menu-title {
-  padding: 10px 12px;
-  cursor: pointer;
-  border-radius: 8px;
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  transition: all 0.25s ease;
-}
-
-.menu-title:hover {
-  background: #374f51;
-  transform: translateX(4px);
-}
-
-.menu-title.active {
-  background: #2b4a4f;
-}
-
-.arrow {
-  transition: transform 0.3s ease;
-  font-size: 12px;
-}
-
-.arrow.rotate {
-  transform: rotate(90deg);
-}
-
-.title-text {
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.submenu {
-  margin-left: 15px;
-  margin-top: 6px;
-  border-left: 2px solid #4b5563;
-  padding-left: 12px;
-  animation: slideDown 0.25s ease;
-}
-
-@keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-5px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.level-1 .title-text {
-  font-size: 13px;
-  color: #e5e7eb;
-}
-
-.level-2 .title-text {
-  font-size: 12.5px;
-  color: #d1d5db;
-}
-
-.submenu-separator {
-  border: none;
-  border-top: 1px solid #6b7280;
-  margin: 6px 0;
-  opacity: 0.6;
-} 
-
-
-
-.menu-icon {
-  margin-right: 8px;
-  display: inline-flex;
-  vertical-align: middle;
-} 
-
- */
-
-
-/* ===== THEME VARIABLES ===== */
-:root {
-  /* Light Theme */
-  --bg-sidebar: #f8fafc;
-  --bg-hover: #eef2f7;
-  --bg-active: #ede9fe;
-  --text-main: #1f2937;
-  --text-muted: #6b7280;
-  --border-color: #e5e7eb;
-  --accent: #6d28d9; /* Accenture purple */
-  --shadow: rgba(0, 0, 0, 0.08);
-}
-
-[data-theme="dark"] {
-  /* Dark Theme */
-  --bg-sidebar: #0f172a;
-  --bg-hover: #1e293b;
-  --bg-active: #312e81;
-  --text-main: #f9fafb;
-  --text-muted: #9ca3af;
-  --border-color: #1f2937;
-  --accent: #a78bfa;
-  --shadow: rgba(0, 0, 0, 0.45);
-}
-
+/* rthese is correct  
 
 .sidebar {
   width: 260px;
@@ -333,5 +100,228 @@
   cursor: pointer;
 }
 
+*/
 
+
+/*these is correct forthe collapse and breadcrumbs
+/* ---------------- Sidebar Base ---------------- */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: #1f2937; /* dark gray */
+  color: #f9fafb; /* light text */
+  display: flex;
+  flex-direction: column;
+  padding: 20px 15px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* ---------------- Sidebar Header / Logo ---------------- */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 10px;
+  margin-bottom: 20px;
+}
+
+/* Logo container (icon + text) */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Logo icon */
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background-color: #fbbf24; /* yellow highlight */
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #1f2937;
+  font-size: 18px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+/* Logo text */
+.logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fbbf24;
+  white-space: nowrap;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Collapse button */
+.collapse-btn {
+  background: none;
+  border: none;
+  color: #fbbf24;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 5px;
+  transition: transform 0.3s ease;
+}
+
+/* Collapsed sidebar adjustments */
+.sidebar.collapsed .logo-text {
+  opacity: 0;
+  transform: translateX(-20px);
+  pointer-events: none;
+}
+
+.sidebar.collapsed .logo-container {
+  justify-content: center;
+}
+
+.sidebar.collapsed .collapse-btn {
+  transform: rotate(180deg);
+}
+
+/* Tooltip on collapsed sidebar */
+.logo-container[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  left: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #374151;
+  color: #fbbf24;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  white-space: nowrap;
+  z-index: 100;
+}
+
+/* ---------------- Breadcrumbs ---------------- */
+.breadcrumbs {
+  background-color: #374151;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #d1d5db;
+  margin-bottom: 15px;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar.collapsed .breadcrumbs {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.breadcrumbs .breadcrumb-separator {
+  margin: 0 6px;
+  color: #fbbf24;
+}
+
+/* ---------------- Menu ---------------- */
+.menu-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Menu item title */
+.menu-title {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu-title:hover {
+  background-color: #374151;
+}
+
+.menu-icon {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #fbbf24;
+  flex-shrink: 0;
+}
+
+.menu-text {
+  white-space: nowrap;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Collapse menu text */
+.sidebar.collapsed .menu-text {
+  opacity: 0;
+  transform: translateX(-20px);
+  pointer-events: none;
+}
+
+/* Chevron rotation for open submenu */
+.chevron {
+  margin-right: 8px;
+  transition: transform 0.2s ease;
+}
+
+.chevron.open {
+  transform: rotate(90deg);
+}
+
+/* Submenu styling */
+.submenu {
+  margin-left: 20px;
+  border-left: 1px solid #4b5563;
+  padding-left: 10px;
+  transition: all 0.2s ease;
+}
+
+/* Separator line in submenu */
+.submenu-separator {
+  border: none;
+  border-top: 1px solid #4b5563;
+  margin: 8px 0;
+}
+
+/* Level-based indentation */
+.menu-item.level-1 .menu-title {
+  padding-left: 15px;
+}
+.menu-item.level-2 .menu-title {
+  padding-left: 25px;
+}
+.menu-item.level-3 .menu-title {
+  padding-left: 35px;
+}
+
+/* Scrollbar styling */
+.menu-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu-wrapper::-webkit-scrollbar-thumb {
+  background-color: #6b7280;
+  border-radius: 3px;
+}
+
+.menu-wrapper::-webkit-scrollbar-track {
+  background-color: transparent;
+}
 

@@ -346,8 +346,9 @@ export default function NewLevelFormWithPermissions() {
           onClick={() => window.history.back()}
           style={{
             background: "transparent",
-            color: "#6F2C91",
-            border: "1px solid #6F2C91",
+           color: "#1976d2",
+border: "1px solid #1976d2",
+
             borderRadius: "6px",
             padding: "6px 16px",
             fontSize: "14px",
@@ -372,7 +373,7 @@ export default function NewLevelFormWithPermissions() {
           background: "#ffffff",
           padding: "40px",
           borderRadius: "10px",
-          borderLeft: "6px solid #6F2C91",
+          borderLeft: "6px solid #1976d2",
           boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
           maxWidth: "900px"
         }}
@@ -403,7 +404,8 @@ export default function NewLevelFormWithPermissions() {
               border: "1px solid #dcdcdc",
               outline: "none"
             }}
-            onFocus={(e) => (e.target.style.borderColor = "#6F2C91")}
+            onFocus={(e) => (e.target.style.borderColor = "#1976d2")}
+
             onBlur={(e) => (e.target.style.borderColor = "#dcdcdc")}
           />
         </div>
@@ -445,7 +447,7 @@ export default function NewLevelFormWithPermissions() {
                   style={{
                     width: "18px",
                     height: "18px",
-                    accentColor: "#6F2C91",
+                    accentColor: "#1976d2",
                     cursor: "pointer"
                   }}
                 />
@@ -461,15 +463,16 @@ export default function NewLevelFormWithPermissions() {
           style={{
             padding: "14px 34px",
             fontSize: "15px",
-            background: "#6F2C91",
+            background: "#1976d2",
             color: "#fff",
             border: "none",
             borderRadius: "6px",
             cursor: "pointer",
             fontWeight: "500"
           }}
-          onMouseEnter={(e) => (e.target.style.background = "#5a2375")}
-          onMouseLeave={(e) => (e.target.style.background = "#6F2C91")}
+          onMouseEnter={(e) => (e.target.style.background = "#115293")}
+          onMouseLeave={(e) => (e.target.style.background = "#1976d2")}
+
         >
           Save Level
         </button>

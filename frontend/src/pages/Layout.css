@@ -1,4 +1,4 @@
- .dashboard-layout {
+   .dashboard-layout {
   display: flex;
   height: 100vh;
   background: #f4f7fa;
@@ -9,4 +9,7 @@
   padding: 25px;
   overflow-y: auto;
 } 
+ 
+  
+ 
 
